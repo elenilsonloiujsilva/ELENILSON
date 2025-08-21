@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naruto – Fan Page</title>
+  <style>
+    :root{
+      --bg:#0b0f1a; --panel:#0f172a; --ink:#eaf1ff; --muted:#a5b0cf; --brand:#ffb703; --accent:#ef4444;
+      --radius: 18px; --ring: rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial; color:var(--ink); background: radial-gradient(1200px 800px at 20% 10%, #18244d 0%, transparent 55%), radial-gradient(800px 600px at 80% 20%, #1b2b66 0%, transparent 60%), var(--bg)}
+    a{color:inherit}
+
+    .wrap{max-width:1100px;margin:0 auto;padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px; background: linear-gradient(180deg,#131c3a,#0e142b); border:1px solid var(--ring); border-radius: var(--radius); padding:12px 16px; box-shadow:0 14px 30px rgba(0,0,0,.35)}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo .mark{width:42px;height:42px; display:grid;place-items:center; border-radius:12px; background: radial-gradient(80% 80% at 50% 20%, #ffd27a, #ff8a00)}
+    .logo .title{font-size:20px; font-weight:900; letter-spacing:.3px}
+    nav{display:flex; gap:8px; flex-wrap:wrap}
+    .btn{background:linear-gradient(180deg,#1d2a57,#18224b); border:1px solid var(--ring); color:var(--ink); padding:8px 12px; border-radius:12px; font-weight:800; cursor:pointer; text-decoration:none}
+    .btn:hover{box-shadow:0 10px 22px rgba(0,0,0,.25)}
+
+    .hero{margin-top:14px; display:grid; grid-template-columns: 1.2fr 1fr; gap:14px}
+    @media (max-width:900px){ .hero{grid-template-columns:1fr; } }
+    .card{background: linear-gradient(180deg,#0f172a,#0b1327); border:1px solid var(--ring); border-radius: var(--radius); padding:14px; box-shadow:0 14px 28px rgba(0,0,0,.35)}
+    .card h1{margin:4px 0 8px; font-size:30px}
+    .muted{color:var(--muted)}
+
+    .img-wrap{position:relative; overflow:hidden; border-radius:14px; border:1px solid var(--ring);}
+    .img-wrap img{width:100%; height:100%; object-fit: cover; display:block}
+    .hero-img{aspect-ratio: 16/9;}
+
+    .grid{display:grid; grid-template-columns: repeat(3, 1fr); gap:10px}
+    @media (max-width:900px){ .grid{grid-template-columns:1fr 1fr} }
+    @media (max-width:600px){ .grid{grid-template-columns:1fr} }
+
+    .badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid var(--ring);border-radius:999px;padding:6px 10px;font-weight:800;font-size:12px}
+    footer{margin:16px 0; color:var(--muted); text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">🍥</div>
+        <div class="title">itachi uchiha
+      </div>
+      <nav>
+        <a class="btn" href="#sobre">Sobre</a>
+        <a class="btn" href="#galeria">Galeria</a>
+        <a class="btn" href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <!-- HERO: Imagem grande do Naruto (troque o src pela sua imagem/URL) -->
+    <section class="hero">
+      <div class="card">
+        <h1>Bem-vindo, shinobi! 🍃</h1>
+        <p class="muted">Esta é uma página para fas <Naruto class="im"></Naruto>
+        <div style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap">
+          <span class="badge">⚡ Ninja Way</span>
+          <span class="badge">🍜 Ichiraku Ramen</span>
+          <span class="badge">🍃 Konoha</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-wrap hero-img">
+          <!-- Coloque seu arquivo de imagem na mesma pasta e nomeie como naruto.jpg, ou use um link completo (https://...) -->
+          <img src="naruto.jpg" alt="Naruto Uzumaki" onerror="this.src='data:image/svg+xml;utf8,\
+            <svg xmlns=\'http://www.w3.org/2000/svg\' width=\'1200\' height=\'675\'>\
+              <defs>\
+                <linearGradient id=\'g\' x1=\'0\' y1=\'0\' x2=\'1\' y2=\'1\'>\
+                  <stop offset=\'0%\' stop-color=\'#1b2b66'/>\
+                  <stop offset=\'100%\' stop-color=\'#0b1327'/>\
+                </linearGradient>\
+              </defs>\
+              <rect width=\'100%\' height=\'100%\' fill=\'url(%23g)\'/>\
+              <g fill=\'#ffffff\' opacity=\'0.85\'>\
+                <text x=\'50%\' y=\'45%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-size=\'48\' font-family=\'system-ui, Arial\'>Imagem não encontrada</text>\
+                <text x=\'50%\' y=\'60%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-size=\'22\' font-family=\'system-ui, Arial\'>Troque o src=\"naruto.jpg\" por um arquivo ou URL</text>\
+              </g>\
+            </svg>';">
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA (troque os src pelos seus arquivos/links) -->
+    <section id="galeria" class="card" style="margin-top:14px;">
+      <h2>Galeria</h2>
+      <p class="muted">Substitua os <code>src</code> abaixo pelos seus arquivos (ex: <code>naruto1.jpg</code>, <code>naruto2.jpg</code>) ou URLs.</p>
+      <div class="grid">
+        <div class="img-wrap" style="aspect-ratio: 1/1"><img src="naruto1.jpg" alt="Naruto em pose 1"></div>
+        <div class="img-wrap" style="aspect-ratio: 1/1"><img src="naruto2.jpg" alt="Naruto em pose 2"></div>
+        <div class="img-wrap" style="aspect-ratio: 1/1"><img src="naruto3.jpg" alt="Naruto em pose 3"></div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="card" style="margin-top:14px;">
+      <h2>Sobre</h2>
+      <p class="muted">Este é um template estático feito em HTML/CSS puro, pronto para copiar e colar no seu site. Para trocar as imagens, basta substituir os caminhos no atributo <code>src</code> das tags <code>&lt;img&gt;</code>. Se usar imagens com direitos autorais, garanta que você tem permissão para exibi-las.</p>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="card" style="margin-top:14px;">
+      <h2>Contato</h2>
+      <form onsubmit="event.preventDefault(); alert('Mensagem enviada! (exemplo)')" style="display:grid; gap:10px; max-width:560px">
+        <input required placeholder="Seu nome" style="padding:10px 12px; border-radius:12px; border:1px solid var(--ring); background:#0b1327; color:var(--ink)">
+        <input required type="email" placeholder="Seu e-mail" style="padding:10px 12px; border-radius:12px; border:1px solid var(--ring); background:#0b1327; color:var(--ink)">
+        <textarea required rows="4" placeholder="Mensagem" style="padding:10px 12px; border-radius:12px; border:1px solid var(--ring); background:#0b1327; color:var(--ink)"></textarea>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <small>Feito com 💛 por um fã de Naruto. Este site não é oficial.</small>
+    </footer>
+  </div>
+</body>
+</html>
